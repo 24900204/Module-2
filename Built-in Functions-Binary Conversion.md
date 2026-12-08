@@ -9,13 +9,15 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
+```python
+a=16
+print(bin(a))
 ```
-x=16
-y=bin(x)
-print(y)
-```
+
 ## Output
-![image](https://github.com/user-attachments/assets/aafea78b-e980-4d72-a40a-e1fcfbef00b6)
+
+<img width="562" height="265" alt="image" src="https://github.com/user-attachments/assets/bc93c40a-488e-4fc2-89b7-6efaff57c457" />
 
 ## Result
-Thus,the Python program to convert the number 16 into its binary representation using built-in Python functions is created successfully.
+
+Thus, the program has been successfully executed.
